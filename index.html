@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171715">
+  <meta name="description" content="L'Oréal-inspired beauty advisor for skincare, makeup, haircare and fragrance recommendations.">
+  <title>L'Oréal | Beauty Advisor Chat</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="announcement">BEAUTY, BACKED BY CURIOSITY <span aria-hidden="true">✦</span> A PERSONALIZED AI EXPERIENCE</div>
+  <header class="site-header">
+    <a href="./" class="brand-link" aria-label="L'Oréal-inspired Beauty Advisor home"><img src="assets/loreal-logo.svg" alt="L'Oréal" width="186" height="48"></a>
+    <nav aria-label="Main navigation"><a href="#discover">Explore</a><a href="#chat">Advisor</a><a href="#about">About</a></nav>
+    <span class="header-status"><span class="status-dot" aria-hidden="true"></span> PERSONAL ADVISOR</span>
+  </header>
+
+  <main>
+    <section class="hero" id="discover" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span> DISCOVER YOUR BEAUTY ROUTINE</p>
+        <h1 id="hero-title">Your beauty.<br><em>Thoughtfully</em> guided.</h1>
+        <p class="hero-description">Ask questions, discover beauty essentials, and build a routine that works for <strong>you.</strong> From skincare and haircare to makeup and fragrance.</p>
+        <a class="hero-action" href="#chat">START A CONVERSATION <span aria-hidden="true">↗</span></a>
+        <div class="hero-micro"><span>01 / DISCOVER</span><span>02 / PERSONALIZE</span><span>03 / GLOW</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-shadow"></div><div class="art-bottle"><div class="bottle-cap"></div><div class="bottle-body"><div class="bottle-type">L'ORÉAL<br><small>PARIS</small></div><div class="bottle-rule"></div><div class="bottle-heading">BEAUTY<br>DISCOVERY</div><div class="bottle-sub">THE ART OF YOU</div><div class="bottle-volume">30 ml / 1.0 fl oz</div></div></div><div class="art-circle circle-one"></div><div class="art-circle circle-two"></div><div class="art-note">THE ART<br>OF BEAUTY <span>↗</span></div></div>
+    </section>
+
+    <section class="categories" aria-labelledby="categories-title"><div class="section-heading"><div><p class="eyebrow">WHAT'S ON YOUR MIND?</p><h2 id="categories-title">Explore your possibilities.</h2></div><span>04 AREAS OF EXPERTISE</span></div>
+      <div class="category-grid">
+        <button type="button" class="category-card" data-prompt="I have combination skin. How do I build a simple morning and evening skincare routine using L'Oréal brands?"><span class="category-number">01</span><span class="category-symbol" aria-hidden="true">✳</span><span class="category-title">SKINCARE</span><span class="category-desc">Routines, ingredients, targeted care</span><span class="category-arrow" aria-hidden="true">↗</span></button>
+        <button type="button" class="category-card" data-prompt="Help me explore a simple everyday makeup look with L'Oréal Paris products. What categories should I consider?"><span class="category-number">02</span><span class="category-symbol" aria-hidden="true">✦</span><span class="category-title">MAKEUP</span><span class="category-desc">Color, coverage, everyday looks</span><span class="category-arrow" aria-hidden="true">↗</span></button>
+        <button type="button" class="category-card" data-prompt="My hair feels dry and frizzy. Which L'Oréal haircare product types should I consider and in what order?"><span class="category-number">03</span><span class="category-symbol" aria-hidden="true">〰</span><span class="category-title">HAIRCARE</span><span class="category-desc">Strength, shine, scalp & texture</span><span class="category-arrow" aria-hidden="true">↗</span></button>
+        <button type="button" class="category-card" data-prompt="How do I choose a fragrance from L'Oréal brands? Ask me a few questions about my preferences."><span class="category-number">04</span><span class="category-symbol" aria-hidden="true">❋</span><span class="category-title">FRAGRANCE</span><span class="category-desc">Scent families, notes & occasions</span><span class="category-arrow" aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section class="advisor-section" id="chat" aria-labelledby="advisor-title">
+      <div class="advisor-intro"><p class="eyebrow">YOUR OWN BEAUTY CONSULTATION</p><h2 id="advisor-title">Ask the <em>beauty advisor.</em></h2><p>Every great routine starts with a conversation. Pick a question or type your own below.</p></div>
+      <div class="chat-shell">
+        <div class="chat-topbar"><div class="advisor-avatar" aria-hidden="true">L<span>✦</span></div><div class="advisor-id"><strong>L'ORÉAL BEAUTY ADVISOR</strong><span>Skincare · Makeup · Haircare · Fragrance</span></div><span class="connection-label" id="connection-label">Checking connection</span></div>
+        <div class="latest-question" id="latest-question" hidden aria-live="polite"><span>YOUR LATEST QUESTION</span><p id="latest-question-text"></p></div>
+        <div class="messages" id="messages" role="log" aria-label="Chat conversation" aria-live="polite" aria-relevant="additions text">
+          <article class="message assistant"><div class="message-icon" aria-hidden="true">L✦</div><div class="message-content"><div class="message-author">BEAUTY ADVISOR</div><div class="message-bubble"><p>Welcome! I'm your L'Oréal beauty advisor. ✨</p><p>Tell me about your skin, hair, makeup style, or the fragrances you love. I'll help you explore product types and build a routine that fits your preferences.</p><p>What would you like to discover?</p></div></div></article>
+        </div>
+        <div class="suggested-prompts" id="suggested-prompts" aria-label="Suggested questions"><button type="button" class="prompt-chip" data-prompt="What is the difference between a face serum and a moisturizer?">Serum vs. moisturizer <span>↗</span></button><button type="button" class="prompt-chip" data-prompt="Can you create a simple three-step morning skincare routine for someone new to skincare?">Build a 3-step routine <span>↗</span></button><button type="button" class="prompt-chip" data-prompt="What are some L'Oréal Paris product categories for an easy everyday makeup look?">Easy makeup look <span>↗</span></button></div>
+        <form id="chat-form" class="chat-form"><label for="user-input" class="sr-only">Ask your beauty question</label><textarea id="user-input" name="message" rows="1" maxlength="1200" placeholder="Ask me about products, routines, and beauty…" required></textarea><button id="send-button" type="submit" aria-label="Send message" title="Send message"><span aria-hidden="true">↗</span></button></form>
+        <div class="chat-bottom"><span id="chat-hint">Beauty-related questions only. AI responses may contain errors.</span><button type="button" id="clear-chat">CLEAR CONVERSATION ↻</button></div>
+      </div>
+      <p class="advisor-note">Independent educational demo inspired by L'Oréal. Not an official L'Oréal service, medical advice, or a substitute for checking a product's instructions.</p>
+    </section>
+  </main>
+  <footer id="about"><div class="footer-top"><img src="assets/loreal-logo.svg" alt="L'Oréal" width="160" height="42"><p>Because your beauty journey is uniquely yours.</p></div><div class="footer-bottom"><span>© 2026 EDUCATIONAL PORTFOLIO PROJECT. NOT AFFILIATED WITH L'ORÉAL.</span><span>DESIGNED FOR THE CURIOUS.</span></div></footer>
+</body>
+</html>
